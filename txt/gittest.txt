@@ -1,0 +1,179 @@
+{
+  "BP_DATA": {
+    "ADDRESS_LINE1": "CLUSTER PASADENA PARK BLOK D3",
+    "ADDRESS_LINE2": "07",
+    "BIRTH_DATE": "1986-03-29 00:00:00",
+    "BPID": "0082290002",
+    "CITY": "KOTAMADYA BEKASI",
+    "COUNTRY": "Indonesia",
+    "COUNTY": "JATIBENING",
+    "DISTRICT": "PONDOK GEDE",
+    "EMAIL_ADDR1": "MT.ANGGANIS@GMAIL.COM",
+    "FNAME": "VONY",
+    "GENDER": "Male",
+    "GUI": "Indonesia",
+    "ID_NUMBER": "3509192903860008",
+    "LNAME": "YUDHA BAYU PRADIKTA",
+    "MPHONE": "08111583758",
+    "NATIONALITY": "Indonesian",
+    "PAYMENT_METHOD": "field not found",
+    "PROVINCE": "KOTAMADYA BEKASI",
+    "RPHONE": "08111583758",
+    "SALES_AREA_DATA": "LinkNet Residential Direct Sales LinkNet Residential",
+    "TITLE": "Mr."
+  },
+  "RFC_RAW": {
+    "ES_RESULT": {
+      "ADDRESS_LINE1": "CLUSTER PASADENA PARK BLOK D3",
+      "ADDRESS_LINE1_2": "PASADENA PARK",
+      "ADDRESS_LINE2": "07",
+      "BIRTH_DATE": "1986-03-29T00:00:00+0700",
+      "BPID": "0082290002",
+      "CITY": "KOTAMADYA BEKASI",
+      "CONTRACT_ACCOUNT": [
+        {
+          "BILL_CYCLE_DESC": "Billing on 7th Every Month",
+          "BPID": "0082290002",
+          "CAID": "10129836",
+          "CA_NAME": "VONY YUDHA BAYU PRADIKTA",
+          "CONTRACT_SITE_ID": "4",
+          "CUSTTYPE": "09",
+          "CUSTTYPE_DESC": "REGULAR",
+          "CYCLE": "0001",
+          "SERVCO_ID": "101",
+          "ZZBILLING_ADDR": "07",
+          "ZZBILLING_ADDR2": "CLUSTER PASADENA PARK BLOK D3 NO. 07",
+          "ZZBILLING_ADDR3": "PASADENA PARK PONDOK GEDE",
+          "ZZBILLING_ADDR4": "KOTAMADYA BEKASI 17412",
+          "ZZCLASS": "CLASS C",
+          "ZZCONFIRMED": "Y",
+          "ZZDWELL": "H",
+          "ZZEMAIL1": "mt.angganis@gmail.com",
+          "ZZFIBERNODE": "DKG19000",
+          "ZZFTAX": "02",
+          "ZZPHONE1": "08111583758",
+          "ZZPHONE3": "08111583758",
+          "ZZSERVICE_ADDR": "PASADENA PARK CLUSTER PASADENA PARK BLOK D3 07",
+          "ZZSERVICE_ADDR2": "JATIBENING",
+          "ZZSERVICE_ADDR3": "PONDOK GEDE  KOTAMADYA BEKASI",
+          "ZZSITE_ID": "01233636",
+          "ZZSTATUS": "PENDING_CHANGE"
+        }
+      ],
+      "CONTRACT_LIST": [
+        {
+          "ARPU": 514000,
+          "CAID": "000010129836",
+          "CONTRACT_ID": "1986",
+          "CONTRACT_STAT": "ACTIVE",
+          "OFFER": "FF007",
+          "OFFERNAME": "OFFER DLITE",
+          "PACKAGE": "PP007",
+          "PACKAGENAME": "PACKAGE JOY_PRO*",
+          "SITEID": "01233636"
+        },
+        {
+          "ARPU": 0,
+          "CAID": "000010129836",
+          "CONTRACT_ID": "1986",
+          "CONTRACT_STAT": "ACTIVE",
+          "OFFER": "FF007",
+          "OFFERNAME": "OFFER DLITE",
+          "PACKAGE": "PP107",
+          "PACKAGENAME": "PAO SERV TV JOY_PRO*",
+          "SITEID": "01233636"
+        },
+        {
+          "ARPU": 0,
+          "CAID": "000010129836",
+          "CONTRACT_ID": "1986",
+          "CONTRACT_STAT": "ACTIVE",
+          "OFFER": "FF007",
+          "OFFERNAME": "OFFER DLITE",
+          "PACKAGE": "PP407",
+          "PACKAGENAME": "PAO BOX INT JOY_PRO*",
+          "SITEID": "01233636"
+        }
+      ],
+      "COUNTRY_DESC": "Indonesia",
+      "COUNTRY_ID": "ID",
+      "COUNTY": "JATIBENING",
+      "DISTRICT": "PONDOK GEDE",
+      "DIST_CHANNEL": "L1",
+      "DIST_CHANNEL_DESC": "Direct Sales",
+      "DIVISION": "L1",
+      "DIVISION_DESC": "LinkNet Residential",
+      "EMAIL1": "MT.ANGGANIS@GMAIL.COM",
+      "FIRST_NAME": "VONY",
+      "GENDER": "Male",
+      "ID_NUMBER": "3509192903860008",
+      "LAST_NAME": "YUDHA BAYU PRADIKTA",
+      "MPHONE": "08111583758",
+      "NATIONALITY": "ID",
+      "NATIONALITY_DESC": "Indonesian",
+      "POST_CODE": "17412",
+      "PROVINCE": "KOTAMADYA BEKASI",
+      "RPHONE": "08111583758",
+      "SALES_ORG": "LN01",
+      "SALES_ORG_DESC": "LinkNet Residential",
+      "TITLE": "Mr."
+    }
+  },
+  "CA_DATA": {
+    "BILLING_ADDR": "07 CLUSTER PASADENA PARK BLOK D3 NO. 07 PASADENA PARK PONDOK GEDE KOTAMADYA BEKASI 17412",
+    "CA_NAME": "VONY YUDHA BAYU PRADIKTA",
+    "CA_PARTNER": "",
+    "CONFIRM_FLAG": "Y",
+    "CONTRACTDETAIL": [
+      {
+        "ARPU": 514000,
+        "CONTRACT_ID": "1986",
+        "CONTRACT_STATUS": "ACTIVE",
+        "LOCK_STATUS": "",
+        "OFFER": "FF007",
+        "OFFERNAME": "OFFER DLITE",
+        "PACKAGES": [
+          {
+            "ARPU": 514000,
+            "PACKAGE": "PP007",
+            "PACKAGENAME": "PACKAGE JOY_PRO*"
+          },
+          {
+            "ARPU": 0,
+            "PACKAGE": "PP107",
+            "PACKAGENAME": "PAO SERV TV JOY_PRO*"
+          },
+          {
+            "ARPU": 0,
+            "PACKAGE": "PP407",
+            "PACKAGENAME": "PAO BOX INT JOY_PRO*"
+          }
+        ]
+      }
+    ],
+    "CONTRACTSTATUS": "PENDING_CHANGE",
+    "CONTRACT_SITE_ID": "4",
+    "CTYPE": "REGULAR",
+    "CUST_TYPE": "09",
+    "CYCLE": 7,
+    "CYCLE_CODE": "0001",
+    "CYCLE_DESC": "Billing on 7th Every Month",
+    "DWELL": "H",
+    "EMAIL1": "mt.angganis@gmail.com",
+    "EMAIL2": "",
+    "EMAIL3": "",
+    "FTAX": "02",
+    "NETWORK_ID": "111",
+    "NETWORK_TYPE": "HFC",
+    "PHONE1": "08111583758",
+    "PHONE2": "",
+    "PHONE3": "08111583758",
+    "SERVICE_ADDR": "PASADENA PARK CLUSTER PASADENA PARK BLOK D3 07 JATIBENING PONDOK GEDE  KOTAMADYA BEKASI",
+    "SITE_ID": "01233636",
+    "WIRELESS_ID": "",
+    "FIBERNODE": "DKG19000",
+    "SCHWIP": "B06",
+    "SERVCO_ID": "101",
+    "CUST_ACCT": "L20250902CA01"
+  }
+}
